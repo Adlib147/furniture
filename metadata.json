@@ -1,0 +1,8 @@
+{
+  "name": "Furniture & Mebel",
+  "description": "Katalog produk furniture & mebel kayu jati dan interior pilihan dengan desain elegan, detail spesifikasi lengkap, keranjang pesanan, dan pemesanan langsung via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,727 @@
+import {
+  CategoryFilter,
+  CategoryMeta,
+  FinishingOption,
+  HeroSlide,
+  Product,
+} from '../types/catalog';
+
+export const IMG_LIVING = '/src/assets/images/hero_living_teak_1796962725367.jpg';
+export const IMG_DINING = '/src/assets/images/dining_trembesi_set_1796962725966.jpg';
+export const IMG_BEDROOM = '/src/assets/images/bedroom_mahogany_dipan_1796962726805.jpg';
+export const IMG_WORKSPACE = '/src/assets/images/workspace_teak_desk_1796962728186.jpg';
+export const IMG_STORAGE = '/src/assets/images/wardrobe_scandi_cabinet_1796962728582.jpg';
+export const IMG_OUTDOOR = '/src/assets/images/outdoor_teak_lounge_1796962728940.jpg';
+
+const FINISHING_NATURAL_WALNUT: FinishingOption = {
+  name: 'Natural Walnut',
+  hex: '#8C6239',
+  note: 'Serat kayu alami hangat dengan lapisan doff halus',
+};
+
+const FINISHING_SALAK_BROWN: FinishingOption = {
+  name: 'Salak Brown',
+  hex: '#5C3A21',
+  note: 'Coklat tua klasik khas mebel jati Jepara',
+};
+
+const FINISHING_DUCO_PUTIH: FinishingOption = {
+  name: 'Duco Putih',
+  hex: '#F3EFEA',
+  note: 'Cat duco halus tahan gores bernuansa terang',
+};
+
+const FINISHING_TEAK_OIL: FinishingOption = {
+  name: 'Teak Oil Matte',
+  hex: '#A97848',
+  note: 'Perlindungan minyak jati murni, menonjolkan pori alami',
+};
+
+const FINISHING_DARK_ESPRESSO: FinishingOption = {
+  name: 'Dark Espresso',
+  hex: '#38251C',
+  note: 'Nuansa kayu gelap modern dan berwibawa',
+};
+
+export const CATEGORY_FILTERS: CategoryFilter[] = [
+  'Semua',
+  'Ruang Tamu',
+  'Kamar Tidur',
+  'Ruang Makan',
+  'Meja Kerja',
+  'Lemari & Rak',
+  'Outdoor',
+];
+
+export const HERO_SLIDES: HeroSlide[] = [
+  {
+    id: 'slide-living',
+    eyebrow: 'Koleksi Unggulan Jepara',
+    title: 'Set Sofa Minimalis Jati Grade A',
+    subtitle:
+      'Konstruksi kayu jati TPK Perhutani dengan bantalan linen breathable yang hangat dan tahan lama.',
+    ctaLabel: 'Lihat Koleksi',
+    targetCategory: 'Ruang Tamu',
+    imageUrl: IMG_LIVING,
+    imagePosition: 'object-center',
+  },
+  {
+    id: 'slide-dining',
+    eyebrow: 'Promo Paket Ruang Makan',
+    title: 'Meja Makan Trembesi Solid Utuh',
+    subtitle:
+      'Hemat hingga 18% untuk set meja makan kayu suar utuh lengkap dengan 6 kursi jati anyaman rotan.',
+    ctaLabel: 'Lihat Koleksi',
+    targetCategory: 'Ruang Makan',
+    imageUrl: IMG_DINING,
+    imagePosition: 'object-center',
+  },
+  {
+    id: 'slide-outdoor',
+    eyebrow: 'Seri Teras & Resor',
+    title: 'Koleksi Teras Jati Tahan Cuaca',
+    subtitle:
+      'Dirancang khusus untuk area semi-outdoor dan taman dengan finishing teak oil anti lembap.',
+    ctaLabel: 'Lihat Koleksi',
+    targetCategory: 'Outdoor',
+    imageUrl: IMG_OUTDOOR,
+    imagePosition: 'object-center',
+  },
+];
+
+export const CATEGORY_META: CategoryMeta[] = [
+  {
+    id: 'Ruang Tamu',
+    description: 'Sofa jati, kursi tamu Jepara, dan meja kopi minimalis',
+    imageUrl: IMG_LIVING,
+    objectPosition: 'object-center',
+  },
+  {
+    id: 'Kamar Tidur',
+    description: 'Dipan kayu mahoni, nakas samping, dan set kamar tenang',
+    imageUrl: IMG_BEDROOM,
+    objectPosition: 'object-center',
+  },
+  {
+    id: 'Ruang Makan',
+    description: 'Meja makan trembesi solid dan kursi makan jati rotan',
+    imageUrl: IMG_DINING,
+    objectPosition: 'object-center',
+  },
+  {
+    id: 'Meja Kerja',
+    description: 'Meja tulis mid-century dan kursi kerja kayu ergonomis',
+    imageUrl: IMG_WORKSPACE,
+    objectPosition: 'object-center',
+  },
+  {
+    id: 'Lemari & Rak',
+    description: 'Lemari Scandinavian 3 pintu dan rak buku besi industrial',
+    imageUrl: IMG_STORAGE,
+    objectPosition: 'object-center',
+  },
+  {
+    id: 'Outdoor',
+    description: 'Kursi santai teras dan bangku taman jati tahan cuaca',
+    imageUrl: IMG_OUTDOOR,
+    objectPosition: 'object-center',
+  },
+];
+
+export const PRODUCTS: Product[] = [
+  {
+    id: 'kursi-tamu-jati-jepara',
+    name: 'Kursi Tamu Jati Minimalis Jepara',
+    category: 'Ruang Tamu',
+    badge: 'Best Seller',
+    shortSpec: 'Kayu Jati Grade A · 180×80×75 cm',
+    price: 4850000,
+    originalPrice: 5600000,
+    stockStatus: 'Ready Stock',
+    rating: 4.9,
+    reviewCount: 128,
+    soldCount: 245,
+    newestRank: 12,
+    material: 'Kayu Jati TPK Perhutani Grade A & Busa Royal Foam Linen',
+    dimensions: '180 × 80 × 75 cm (Set 3-1-1 + Meja)',
+    weight: '68 kg',
+    warranty: 'Garansi Konstruksi 5 Tahun',
+    finishingOptions: [
+      FINISHING_NATURAL_WALNUT,
+      FINISHING_SALAK_BROWN,
+      FINISHING_TEAK_OIL,
+    ],
+    description:
+      'Dirakit dengan sambungan purus tradisional pengrajin Jepara tanpa paku terbuka. Rangka kayu jati pilihan melalui proses oven kiln-dry sehingga stabil, tidak mudah retak, serta dilengkapi sarung bantal linen lepas-pasang yang mudah dibersihkan.',
+    highlights: [
+      'Kayu jati tua kadar air 12% anti susut dan anti rayap',
+      'Bantalan busa density tinggi tidak mudah kempes',
+      'Sarung kain linen premium dengan resleting tersembunyi',
+    ],
+    gallery: [
+      {
+        url: IMG_LIVING,
+        label: 'Tampak Utama',
+        objectPosition: 'object-[16%_75%]',
+        scaleClass: 'scale-[1.35]',
+      },
+      {
+        url: IMG_LIVING,
+        label: 'Konteks Ruangan',
+        objectPosition: 'object-center',
+        scaleClass: 'scale-100',
+      },
+      {
+        url: IMG_LIVING,
+        label: 'Detail Sudut & Meja',
+        objectPosition: 'object-[68%_82%]',
+        scaleClass: 'scale-[1.45]',
+      },
+    ],
+  },
+  {
+    id: 'sofa-l-shape-jati-linen',
+    name: 'Sofa L-Shape Jati & Linen Natural',
+    category: 'Ruang Tamu',
+    badge: 'Kayu Jati',
+    shortSpec: 'Jati Solid & Linen · 240×160×78 cm',
+    price: 8950000,
+    stockStatus: 'Pre-Order 7–14 Hari',
+    rating: 4.9,
+    reviewCount: 64,
+    soldCount: 98,
+    newestRank: 11,
+    material: 'Kayu Jati Solid Kiln-Dry & Kain Linen Belgia Natural',
+    dimensions: '240 × 160 × 78 cm',
+    weight: '86 kg',
+    warranty: 'Garansi Konstruksi 5 Tahun',
+    finishingOptions: [
+      FINISHING_NATURAL_WALNUT,
+      FINISHING_TEAK_OIL,
+      FINISHING_SALAK_BROWN,
+    ],
+    description:
+      'Sofa sudut berukuran lega yang memadukan garis arsitektural kontemporer dengan kehangatan rangka kayu jati solid. Ideal untuk ruang keluarga modern yang mengutamakan kenyamanan duduk jangka panjang dan estetika bersih.',
+    highlights: [
+      'Dudukan ekstra dalam 62 cm untuk relaksasi keluarga',
+      'Konfigurasi sudut L dapat dipesan kiri atau kanan',
+      'Finishing water-based ramah lingkungan dan tidak berbau tajam',
+    ],
+    gallery: [
+      {
+        url: IMG_LIVING,
+        label: 'Tampak Utama',
+        objectPosition: 'object-[50%_62%]',
+        scaleClass: 'scale-[1.08]',
+      },
+      {
+        url: IMG_LIVING,
+        label: 'Sudut Sandaran',
+        objectPosition: 'object-[82%_75%]',
+        scaleClass: 'scale-[1.4]',
+      },
+      {
+        url: IMG_LIVING,
+        label: 'Detail Meja Kopi',
+        objectPosition: 'object-[52%_76%]',
+        scaleClass: 'scale-[1.5]',
+      },
+    ],
+  },
+  {
+    id: 'meja-makan-trembesi-6-kursi',
+    name: 'Meja Makan Trembesi 6 Kursi',
+    category: 'Ruang Makan',
+    badge: 'Promo',
+    shortSpec: 'Kayu Trembesi Utuh · 200×90×76 cm',
+    price: 7450000,
+    originalPrice: 8900000,
+    stockStatus: 'Ready Stock',
+    rating: 5.0,
+    reviewCount: 94,
+    soldCount: 176,
+    newestRank: 10,
+    material: 'Papan Kayu Trembesi Solid Utuh (Tebal 6 cm) & Kursi Jati',
+    dimensions: '200 × 90 × 76 cm',
+    weight: '115 kg',
+    warranty: 'Garansi Konstruksi 5 Tahun',
+    finishingOptions: [
+      FINISHING_NATURAL_WALNUT,
+      FINISHING_SALAK_BROWN,
+      FINISHING_DARK_ESPRESSO,
+    ],
+    description:
+      'Setiap daun meja terbuat dari satu potong papan kayu trembesi solid tanpa sambungan sehingga corak seratnya unik dan berkarakter. Dilengkapi kaki papan solid kokoh serta enam kursi makan ergonomis bernuansa hangat.',
+    highlights: [
+      'Daun meja solid slab tebal 6 cm tanpa sambungan lem',
+      'Lapisan top-coat tahan panas piring dan noda minuman',
+      'Termasuk 6 unit kursi makan jati dudukan anyaman rotan',
+    ],
+    gallery: [
+      {
+        url: IMG_DINING,
+        label: 'Tampak Utama',
+        objectPosition: 'object-center',
+        scaleClass: 'scale-100',
+      },
+      {
+        url: IMG_DINING,
+        label: 'Detail Serat Papan',
+        objectPosition: 'object-[36%_66%]',
+        scaleClass: 'scale-[1.45]',
+      },
+      {
+        url: IMG_DINING,
+        label: 'Detail Kursi Rotan',
+        objectPosition: 'object-[70%_72%]',
+        scaleClass: 'scale-[1.45]',
+      },
+    ],
+  },
+  {
+    id: 'set-kursi-makan-jati-rotan',
+    name: 'Set Kursi Makan Jati & Anyaman Rotan (4 Unit)',
+    category: 'Ruang Makan',
+    badge: 'Kayu Jati',
+    shortSpec: 'Jati & Rotan Alami · 54×52×77 cm',
+    price: 3650000,
+    stockStatus: 'Ready Stock',
+    rating: 4.8,
+    reviewCount: 52,
+    soldCount: 112,
+    newestRank: 8,
+    material: 'Kayu Jati Solid & Anyaman Rotan Alami Cirebon',
+    dimensions: '54 × 52 × 77 cm (per kursi, isi 4 unit)',
+    weight: '24 kg (total 4 unit)',
+    warranty: 'Garansi Konstruksi 3 Tahun',
+    finishingOptions: [
+      FINISHING_NATURAL_WALNUT,
+      FINISHING_TEAK_OIL,
+      FINISHING_SALAK_BROWN,
+    ],
+    description:
+      'Kursi makan berlengan melengkung dengan sandaran punggung mengikuti postur tubuh. Dudukan anyaman rotan alami memberikan sirkulasi udara sejuk dan tampilan artisanal yang menyatu dengan berbagai gaya meja makan.',
+    highlights: [
+      'Sandaran lengkung solid dibentuk dari kayu utuh',
+      'Anyaman rotan rapat berlapis anti jamur dan kuat',
+      'Bobot ringan namun mampu menahan beban hingga 130 kg',
+    ],
+    gallery: [
+      {
+        url: IMG_DINING,
+        label: 'Tampak Utama',
+        objectPosition: 'object-[72%_72%]',
+        scaleClass: 'scale-[1.45]',
+      },
+      {
+        url: IMG_DINING,
+        label: 'Penataan Ruang Makan',
+        objectPosition: 'object-center',
+        scaleClass: 'scale-100',
+      },
+      {
+        url: IMG_DINING,
+        label: 'Detail Credenza & Sisi',
+        objectPosition: 'object-[80%_55%]',
+        scaleClass: 'scale-[1.35]',
+      },
+    ],
+  },
+  {
+    id: 'dipan-tempat-tidur-mahoni',
+    name: 'Dipan Tempat Tidur Kayu Mahoni',
+    category: 'Kamar Tidur',
+    badge: 'Promo',
+    shortSpec: 'Kayu Mahoni Oven · 160×200 cm (Queen)',
+    price: 3850000,
+    originalPrice: 4450000,
+    stockStatus: 'Ready Stock',
+    rating: 4.9,
+    reviewCount: 87,
+    soldCount: 164,
+    newestRank: 9,
+    material: 'Kayu Mahoni Solid Kiln-Dry & Penyangga Slats Jati',
+    dimensions: '212 × 168 × 105 cm (Kasur 160×200 cm)',
+    weight: '62 kg',
+    warranty: 'Garansi Konstruksi 3 Tahun',
+    finishingOptions: [
+      FINISHING_NATURAL_WALNUT,
+      FINISHING_DUCO_PUTIH,
+      FINISHING_SALAK_BROWN,
+    ],
+    description:
+      'Dipan bergaya minimalis tropis dengan sandaran kepala bilah vertikal yang rapi dan simetris. Struktur rangka menggunakan baut tanam knockdown presisi yang bebas bunyi derit dan mudah dipindahkan.',
+    highlights: [
+      'Headboard bilah kayu solid tinggi 105 cm nyaman untuk bersandar',
+      'Sistem rakit knockdown kokoh tanpa bunyi berderit',
+      'Tersedia juga permintaan ukuran King 180×200 cm',
+    ],
+    gallery: [
+      {
+        url: IMG_BEDROOM,
+        label: 'Tampak Utama',
+        objectPosition: 'object-[60%_55%]',
+        scaleClass: 'scale-[1.08]',
+      },
+      {
+        url: IMG_BEDROOM,
+        label: 'Detail Headboard',
+        objectPosition: 'object-[36%_42%]',
+        scaleClass: 'scale-[1.45]',
+      },
+      {
+        url: IMG_BEDROOM,
+        label: 'Detail Rangka Kaki',
+        objectPosition: 'object-[74%_78%]',
+        scaleClass: 'scale-[1.45]',
+      },
+    ],
+  },
+  {
+    id: 'set-nakas-kamar-jati',
+    name: 'Nakas Samping Tempat Tidur Jati Minimalis',
+    category: 'Kamar Tidur',
+    badge: 'Pre-Order',
+    shortSpec: 'Kayu Jati Grade A · 50×42×55 cm',
+    price: 1450000,
+    stockStatus: 'Pre-Order 7–14 Hari',
+    rating: 4.8,
+    reviewCount: 41,
+    soldCount: 83,
+    newestRank: 6,
+    material: 'Kayu Jati Solid & Rel Laci Soft-Close',
+    dimensions: '50 × 42 × 55 cm',
+    weight: '14 kg',
+    warranty: 'Garansi Konstruksi 3 Tahun',
+    finishingOptions: [
+      FINISHING_NATURAL_WALNUT,
+      FINISHING_SALAK_BROWN,
+      FINISHING_DUCO_PUTIH,
+    ],
+    description:
+      'Meja nakas berdesain bersih dengan satu laci tanpa gagang menonjol (handleless bevel) sehingga aman di ruang tidur. Proporsinya pas untuk meletakkan lampu tidur, buku bacaan, dan perlengkapan malam hari.',
+    highlights: [
+      'Rel laci soft-close tertutup halus tanpa suara hentakan',
+      'Sudut tepi dihaluskan untuk kenyamanan penggunaan harian',
+      'Finishing tahan noda air gelas dan mudah dilap',
+    ],
+    gallery: [
+      {
+        url: IMG_BEDROOM,
+        label: 'Tampak Utama',
+        objectPosition: 'object-[14%_68%]',
+        scaleClass: 'scale-[1.55]',
+      },
+      {
+        url: IMG_BEDROOM,
+        label: 'Paduan Kamar Tidur',
+        objectPosition: 'object-center',
+        scaleClass: 'scale-100',
+      },
+      {
+        url: IMG_BEDROOM,
+        label: 'Detail Laci & Top',
+        objectPosition: 'object-[16%_58%]',
+        scaleClass: 'scale-[1.7]',
+      },
+    ],
+  },
+  {
+    id: 'meja-kerja-jati-midcentury',
+    name: 'Meja Kerja Jati Mid-Century 2 Laci',
+    category: 'Meja Kerja',
+    badge: 'Best Seller',
+    shortSpec: 'Kayu Jati Solid · 130×60×75 cm',
+    price: 3250000,
+    originalPrice: 3750000,
+    stockStatus: 'Ready Stock',
+    rating: 4.9,
+    reviewCount: 112,
+    soldCount: 218,
+    newestRank: 11,
+    material: 'Kayu Jati Solid & Handle Kuningan Brushed Brass',
+    dimensions: '130 × 60 × 75 cm',
+    weight: '34 kg',
+    warranty: 'Garansi Konstruksi 5 Tahun',
+    finishingOptions: [
+      FINISHING_NATURAL_WALNUT,
+      FINISHING_TEAK_OIL,
+      FINISHING_SALAK_BROWN,
+    ],
+    description:
+      'Meja kerja ramping berkarakter mid-century dengan dua laci lebar untuk menyimpan laptop, dokumen, dan alat tulis agar meja selalu rapi. Kaki tirus miring memberikan ruang kaki leluasa serta stabilitas maksimal.',
+    highlights: [
+      'Dua laci penyimpanan lega dengan tarikan kuningan solid',
+      'Permukaan luas muat monitor eksternal dan laptop bersamaan',
+      'Lubang manajemen kabel tersembunyi di sisi belakang opsional',
+    ],
+    gallery: [
+      {
+        url: IMG_WORKSPACE,
+        label: 'Tampak Utama',
+        objectPosition: 'object-[70%_55%]',
+        scaleClass: 'scale-[1.22]',
+      },
+      {
+        url: IMG_WORKSPACE,
+        label: 'Set Ruang Kerja',
+        objectPosition: 'object-center',
+        scaleClass: 'scale-100',
+      },
+      {
+        url: IMG_WORKSPACE,
+        label: 'Detail Laci & Brass',
+        objectPosition: 'object-[56%_46%]',
+        scaleClass: 'scale-[1.55]',
+      },
+    ],
+  },
+  {
+    id: 'kursi-kerja-jati-rotan',
+    name: 'Kursi Kerja Jati & Rotan Ergonomis',
+    category: 'Meja Kerja',
+    badge: 'Kayu Jati',
+    shortSpec: 'Jati & Rotan Alami · 52×50×82 cm',
+    price: 1650000,
+    originalPrice: 1950000,
+    stockStatus: 'Ready Stock',
+    rating: 4.8,
+    reviewCount: 69,
+    soldCount: 141,
+    newestRank: 7,
+    material: 'Kayu Jati Grade A & Anyaman Rotan Webbing Asli',
+    dimensions: '52 × 50 × 82 cm',
+    weight: '7,5 kg',
+    warranty: 'Garansi Konstruksi 3 Tahun',
+    finishingOptions: [
+      FINISHING_NATURAL_WALNUT,
+      FINISHING_TEAK_OIL,
+      FINISHING_DARK_ESPRESSO,
+    ],
+    description:
+      'Kursi kerja sekaligus kursi belajar dengan kontur dudukan melengkung yang menopang punggung selama bekerja dari rumah. Kombinasi jati solid dan rotan alami menghadirkan kesan ruang kerja tenang tanpa terasa kaku.',
+    highlights: [
+      'Sandaran dan dudukan rotan breathable tidak panas dipakai lama',
+      'Kaki kayu bersudut seimbang dengan bantalan anti gores lantai',
+      'Tinggi dudukan 45 cm ideal untuk meja kerja standar 75 cm',
+    ],
+    gallery: [
+      {
+        url: IMG_WORKSPACE,
+        label: 'Tampak Utama',
+        objectPosition: 'object-[32%_66%]',
+        scaleClass: 'scale-[1.45]',
+      },
+      {
+        url: IMG_WORKSPACE,
+        label: 'Paduan Meja Kerja',
+        objectPosition: 'object-center',
+        scaleClass: 'scale-100',
+      },
+      {
+        url: IMG_WORKSPACE,
+        label: 'Detail Anyaman Rotan',
+        objectPosition: 'object-[28%_55%]',
+        scaleClass: 'scale-[1.7]',
+      },
+    ],
+  },
+  {
+    id: 'lemari-pakaian-3-pintu-scandi',
+    name: 'Lemari Pakaian 3 Pintu Scandinavian',
+    category: 'Lemari & Rak',
+    badge: 'Promo',
+    shortSpec: 'Kayu Jati Solid · 150×55×200 cm',
+    price: 6850000,
+    originalPrice: 7600000,
+    stockStatus: 'Pre-Order 7–14 Hari',
+    rating: 4.9,
+    reviewCount: 73,
+    soldCount: 132,
+    newestRank: 10,
+    material: 'Kayu Jati Solid Grade A & Engsel Soft-Close Stainless',
+    dimensions: '150 × 55 × 200 cm',
+    weight: '98 kg',
+    warranty: 'Garansi Konstruksi 5 Tahun',
+    finishingOptions: [
+      FINISHING_NATURAL_WALNUT,
+      FINISHING_SALAK_BROWN,
+      FINISHING_DUCO_PUTIH,
+    ],
+    description:
+      'Lemari pakaian tiga pintu bergaya Skandinavia dengan tarikan coakan vertikal terintegrasi dan sudut membulat yang elegan. Bagian dalam dilengkapi ruang gantung tinggi, ambalan lipat lepas-pasang, serta dua laci penyimpanan bawah.',
+    highlights: [
+      '3 kompartemen lega: 2 pintu gantung + 1 pintu rak lipat 4 susun',
+      'Engsel sendok hidrolik soft-close anti banting',
+      'Kaki kayu tinggi 14 cm memudahkan pembersihan kolong lemari',
+    ],
+    gallery: [
+      {
+        url: IMG_STORAGE,
+        label: 'Tampak Utama',
+        objectPosition: 'object-[28%_52%]',
+        scaleClass: 'scale-[1.35]',
+      },
+      {
+        url: IMG_STORAGE,
+        label: 'Konteks Interior',
+        objectPosition: 'object-center',
+        scaleClass: 'scale-100',
+      },
+      {
+        url: IMG_STORAGE,
+        label: 'Detail Handle Coak',
+        objectPosition: 'object-[32%_50%]',
+        scaleClass: 'scale-[1.7]',
+      },
+    ],
+  },
+  {
+    id: 'rak-buku-industrial-besi-kayu',
+    name: 'Rak Buku Industrial Besi & Kayu',
+    category: 'Lemari & Rak',
+    badge: 'Best Seller',
+    shortSpec: 'Besi Hollow & Jati · 90×35×185 cm',
+    price: 2350000,
+    stockStatus: 'Ready Stock',
+    rating: 4.9,
+    reviewCount: 105,
+    soldCount: 204,
+    newestRank: 9,
+    material: 'Rangka Besi Hollow Powder-Coated Hitam & Ambalan Jati Solid',
+    dimensions: '90 × 35 × 185 cm (5 Susun)',
+    weight: '29 kg',
+    warranty: 'Garansi Konstruksi 3 Tahun',
+    finishingOptions: [
+      FINISHING_NATURAL_WALNUT,
+      FINISHING_SALAK_BROWN,
+      FINISHING_DARK_ESPRESSO,
+    ],
+    description:
+      'Rak pajang lima tingkat bergaya industrial modern yang memadukan rangka besi hitam matte kokoh dengan papan kayu jati tebal 2,5 cm. Cocok untuk menata koleksi buku, tanaman hias indoor, hingga keramik dekoratif.',
+    highlights: [
+      'Cat besi powder coating anti karat dan tidak mudah terkelupas',
+      'Setiap ambalan mampu menopang beban hingga 35 kg',
+      'Dilengkapi sepatu pengatur ketinggian untuk lantai tidak rata',
+    ],
+    gallery: [
+      {
+        url: IMG_STORAGE,
+        label: 'Tampak Utama',
+        objectPosition: 'object-[78%_52%]',
+        scaleClass: 'scale-[1.38]',
+      },
+      {
+        url: IMG_STORAGE,
+        label: 'Paduan Ruang',
+        objectPosition: 'object-center',
+        scaleClass: 'scale-100',
+      },
+      {
+        url: IMG_STORAGE,
+        label: 'Detail Ambalan',
+        objectPosition: 'object-[75%_44%]',
+        scaleClass: 'scale-[1.75]',
+      },
+    ],
+  },
+  {
+    id: 'kursi-santai-teras-jati-outdoor',
+    name: 'Kursi Santai Teras Jati Outdoor (Set 2+1)',
+    category: 'Outdoor',
+    badge: 'Promo',
+    shortSpec: 'Jati Outdoor Grade A · 76×80×78 cm',
+    price: 5450000,
+    originalPrice: 6200000,
+    stockStatus: 'Ready Stock',
+    rating: 4.9,
+    reviewCount: 58,
+    soldCount: 119,
+    newestRank: 12,
+    material: 'Kayu Jati Grade A Outdoor & Kain Sunproof Water-Repellent',
+    dimensions: 'Kursi 76×80×78 cm (2 unit) + Meja 55×55×48 cm',
+    weight: '46 kg',
+    warranty: 'Garansi Konstruksi 5 Tahun',
+    finishingOptions: [
+      FINISHING_TEAK_OIL,
+      FINISHING_NATURAL_WALNUT,
+      FINISHING_SALAK_BROWN,
+    ],
+    description:
+      'Set kursi santai teras berkelas resor yang dirancang khusus menghadapi iklim tropis Indonesia. Menggunakan kayu jati berkandungan minyak alami tinggi serta bantalan luar ruang berbahan water-repellent yang cepat kering.',
+    highlights: [
+      'Tahan paparan sinar UV dan percikan hujan di area teras',
+      'Sandaran tangan ergonomis melengkung nyaman untuk bersantai',
+      'Termasuk 2 kursi santai + 1 meja samping jati solid',
+    ],
+    gallery: [
+      {
+        url: IMG_OUTDOOR,
+        label: 'Tampak Utama',
+        objectPosition: 'object-center',
+        scaleClass: 'scale-100',
+      },
+      {
+        url: IMG_OUTDOOR,
+        label: 'Detail Lengan Kursi',
+        objectPosition: 'object-[26%_65%]',
+        scaleClass: 'scale-[1.45]',
+      },
+      {
+        url: IMG_OUTDOOR,
+        label: 'Detail Meja Samping',
+        objectPosition: 'object-[56%_68%]',
+        scaleClass: 'scale-[1.55]',
+      },
+    ],
+  },
+  {
+    id: 'meja-kopi-teras-jati-solid',
+    name: 'Meja Samping & Lounge Taman Jati Solid',
+    category: 'Outdoor',
+    badge: 'Pre-Order',
+    shortSpec: 'Jati Slatted Outdoor · 60×60×48 cm',
+    price: 2750000,
+    stockStatus: 'Pre-Order 7–14 Hari',
+    rating: 4.8,
+    reviewCount: 33,
+    soldCount: 64,
+    newestRank: 5,
+    material: 'Kayu Jati Perhutani Solid & Baut Kuningan Anti Karat',
+    dimensions: 'Kursi Single 76×80×78 cm + Meja 60×60×48 cm',
+    weight: '26 kg',
+    warranty: 'Garansi Konstruksi 5 Tahun',
+    finishingOptions: [
+      FINISHING_TEAK_OIL,
+      FINISHING_NATURAL_WALNUT,
+      FINISHING_SALAK_BROWN,
+    ],
+    description:
+      'Paket ringkas satu kursi santai dan meja bilah jati solid untuk balkon apartemen, sudut taman, maupun tepi kolam renang. Celah antar bilah daun meja dirancang agar air hujan langsung mengalir dan tidak menggenang.',
+    highlights: [
+      'Desain daun meja slatted anti genangan air hujan',
+      'Menggunakan perangkat keras kuningan anti karat',
+      'Ukuran ringkas cocok untuk balkon maupun teras minimalis',
+    ],
+    gallery: [
+      {
+        url: IMG_OUTDOOR,
+        label: 'Tampak Utama',
+        objectPosition: 'object-[70%_58%]',
+        scaleClass: 'scale-[1.35]',
+      },
+      {
+        url: IMG_OUTDOOR,
+        label: 'Konteks Teras',
+        objectPosition: 'object-center',
+        scaleClass: 'scale-100',
+      },
+      {
+        url: IMG_OUTDOOR,
+        label: 'Detail Daun Meja',
+        objectPosition: 'object-[50%_68%]',
+        scaleClass: 'scale-[1.65]',
+      },
+    ],
+  },
+];
